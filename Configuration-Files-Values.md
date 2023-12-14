@@ -16,25 +16,25 @@ Usage: ResGameLo="[screen width]x[screen height]x[screen colour depth]"
 
 e.g. ResGameLo="320x200x24"
 
-The low resolution screenmode to use. This mode uses the low resolution art assets, so there is little reason to change it. What the setting is most useful for is to change the screen bit depth for compatiblity with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
+The low resolution screen mode to use. This mode uses the low resolution art assets, so there is little reason to change it. What the setting is most useful for is to change the screen bit depth for compatibility with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
 
 ### ResMenu
 Usage: ResMenu="[screen width]x[screen height]x[screen colour depth]"
 
 e.g. ResMenu="640x480x8"
 
-The screenmode to use for the "projector" main menus. Note that changing this is entirely prelimnary, and all objects currently do not scale correctly at resolutions higher than the default 640 x 480. The main use of the setting currently is to change the screen bit depth for compatiblity with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
+The screen mode to use for the "projector" main menus. Note that changing this is entirely preliminary, and all objects currently do not scale correctly at resolutions higher than the default 640 x 480. The main use of the setting currently is to change the screen bit depth for compatibility with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
 
 ### ResFMVVidHi
 Usage: ResFMVVidHi="[screen width]x[screen height]x[screen colour depth]"
 
 e.g. ResFMVVidHi="640x480x8"
 
-Sets the screenmode for the high resolution FMVs. These are the ones seen on completion or failure of a level. They are intended to run in 640 x 480 mode, but can be upscaled using this setting. The main use of the setting currently is to change the screen bit depth for compatiblity with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
+Sets the screen mode for the high resolution FMVs. These are the ones seen on completion or failure of a level. They are intended to run in 640 x 480 mode, but can be upscaled using this setting. The main use of the setting currently is to change the screen bit depth for compatibility with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
 
 ### ResFMVidLo
 Usage: ResFMVVidLo="[screen width]x[screen height]x[screen colour depth]"
 
 e.g. ResFMVVidLo="320x200x8"
 
-Sets the screenmode for the low resolution FMVs. This includes the intro FMV and end sequences for the game. They are intended to run in 320 x 200 mode, but can be upscaled using this setting. The main use of the setting currently is to change the screen bit depth for compatiblity with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
+Sets the screen mode for the low resolution FMVs. This includes the intro FMV and end sequences for the game. They are intended to run in 320 x 200 mode, but can be upscaled using this setting. The main use of the setting currently is to change the screen bit depth for compatibility with older graphics cards. Try setting this to 24 bit if you have issues with a corrupt screen in-game.
