@@ -1,0 +1,36 @@
+# Introduction
+
+This is a fan-made open source port of the Bullfrog Productions game Syndicate Wars for modern operating systems. The objective of the project is to make the game playable on modern operating systems as well as fix legacy game bugs, and introduce some new features and improvements to the original game.
+
+This project is a continuation of the original [Syndicate Wars port](http://swars.vexillium.org/) created by Unavowed and Gynvael Coldwind. However, they are not involved with development of this project, so please do not contact them for support.
+
+This project is entirely fan-led and non-profit, and has no connection to Electronic Arts Inc.
+
+# Features Overview
+
+An overview of some of the features and improvements compared to the original releases of the game:
+* Runs on Windows, Linux, and MacOS
+* Windowed support
+* Support for higher resolution graphic rendering
+* Integrated support for pre-alpha level formats, allowing another 72 levels that came with the game to be played
+* Preliminary restoration and expansion of the cut Unguided campaign
+* Many original game bugs fixed, including explosives inventory issues, the ability to hear the second MIDI tension tune, and several game text and mission briefing errors
+
+# Getting Started
+
+## Installing the game
+
+The fan port does not include Syndicate Wars' data files. To install the game you will need an original copy of the game for its data files. At this point it's believed all released versions of the game on PC are supported, including the following:
+
+* [GoG Download version](https://www.gog.com/en/game/syndicate_wars)
+* Original European/USA DOS release CD
+* German DOS release CD
+* Japanese Windows release CD - only English and French languages from this release are supported, Japanese text is not yet supported.
+* Korean DOS release CD - Choose English language only if using
+
+The Taiwanese version has not yet been tested, but is believed to also work.
+The GoG and European/USA releases are the recommended versions to install from. The Japanese and Korean versions are not recommended due to the removal of some content from both versions, and many balance changes to the latter.
+For German language you will need either the GoG version of the game, or the specific German CD. The standard European release of the game does not include German language files.
+
+If you are installing the game for the first time on Windows, please download the Setup file from the releases page. This will guide you through the process and make sure everything is setup for the game to work correctly. If you are upgrading an existing installation the patch download is recommended, just extract the contents of mingw32\opt\swars in the zip file over your existing game installation.
+If you are installing the game from a CD iso image running from a virtual drive in Windows, please do NOT choose to install the music. The current audio ripping tool will fail on virtual drives. Instead please rip the audio tracks manually yourself to a directory called Music in the root of the install directories. The ripped tracks need to be in Ogg Vorbis format, with the file names track_1.ogg, track_2.ogg, and track_3.ogg.
