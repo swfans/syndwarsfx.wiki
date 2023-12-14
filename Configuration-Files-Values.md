@@ -1,4 +1,4 @@
-The Syndicate Wars port now supports many new configuration values that must be set in the config.ini file in the game's root directory. These variables are not present by default, and must be added in by hand using a text editor. They are intended for use by advanced users.
+The Syndicate Wars port now supports many new configuration values that must be set in the **config.ini** file in the game's root directory. These variables are not present by default, and must be added in by hand using a text editor. They are intended for use by advanced users.
 
 ### ResGameHi
 Usage: ResGameHi="[screen width]x[screen height]x[screen colour depth]"
