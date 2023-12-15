@@ -34,3 +34,9 @@ For German language you will need either the GoG version of the game, or the spe
 
 If you are installing the game for the first time on Windows, please download the Setup file from the releases page. This will guide you through the process and make sure everything is setup for the game to work correctly. If you are upgrading an existing installation the patch download is recommended, just extract the contents of mingw32\opt\swars in the zip file over your existing game installation.
 If you are installing the game from a CD iso image running from a virtual drive in Windows, please do NOT choose to install the music. The current audio ripping tool will fail on virtual drives. Instead please rip the audio tracks manually yourself to a directory called Music in the root of the install directories. The ripped tracks need to be in Ogg Vorbis format, with the file names track_1.ogg, track_2.ogg, and track_3.ogg.
+
+## Bugs and Troubleshooting
+If you have a problem with the port, please check the [FAQS-&-Troubleshooting](FAQS-&-Troubleshooting) page first in case it is a known issue. If it is not mentioned there, please also check existing open issues for the project. If there is not an existing issue for your problem, please make a new one. When logging issues, check and include the following if possible before posting:
+* Is this a bug that actually happens in the original DOS version of the game?
+* What are the exact steps needed to reproduce the problem? Which campaign/which mission (if applicable)?
+* Does it happen in older versions of the port? If possible please try older versions to pin down exactly when a problem arose, if it's a regression of a previously working feature. This will greatly help with finding a potential fix.
