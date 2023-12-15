@@ -59,7 +59,7 @@ These are debug options from the original DOS version. The purpose of many of th
 {| class="wikitable"
 ! Argument !! Notes
 |-
-| '''-A''' || Enter game mode 1. Unknown effect
+| '''-A''' || Enter game mode 1. When used in conjunction with -m, starts the player with no weapons (likely using the non-existent equip screen inventory instead of level defaults)
 |-
 | '''-B''' || Test scenario 99? Unknown purpose
 |-
