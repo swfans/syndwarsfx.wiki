@@ -23,7 +23,7 @@ These are arguments that are new to the port, or have changed syntax since the D
 | '''-u''' || Set player username. This will load existing saved preferences under that name to import settings like key bindings, deep radar and audio settings on game start (using '''-m''' argument). E.g. '''-u JOHN'''
 |}
 
-===Original Game Player Arguments===
+===Original Game Arguments===
 Arguments to assist single player modes of the game
 
 {| class="wikitable"
