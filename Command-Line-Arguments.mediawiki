@@ -12,7 +12,7 @@ These are arguments that are new to the port, or have changed syntax since the D
 |-
 | '''-L''' or '''--level-deep-fix''' || Applies extra automatic fixes to some game logic linking characters, weapons and vehicles. This can fix issues on some cut levels, but is not recommended in normal play as it may break some correct relationships. An example of intended use is to face the cut final boss of the game on the Moon levels, e.g. '''-L -m 0,101'''
 |-
-| '''-m (campaign number),(mission index number)''' || start the game directly on the specified mission with the level's pre-set default weapon loadouts. Note this has changed syntax from the original game and now needs the desired campaign number added as well. 0 = Eurocorp campaign, 1 = Church of the New Epoch, 2 = Unguided. e.g. '''-m 1,48'''. Note, unlike the original game, there must now be a space between the '''-m''' and the numbers.
+| '''-m (campaign number),(mission index number)''' || start the game directly on the specified mission with the level's pre-set default weapon loadouts. Note this has changed syntax from the original game and now needs the desired campaign number added as well. 0 = Eurocorp campaign, 1 = Church of the New Epoch, 2 = Unguided. e.g. '''-m 1,48'''. Note, unlike the original game, there must now be a space between the '''-m''' and the numbers. Note starting with -m also enables the cheat mode automatically
 |-
 | '''-S''' or '''--nostretch''' || Don't stretch 320 x 200 screens to the high res screen mode (i.e. actually display them as 320 x 200)
 |-
