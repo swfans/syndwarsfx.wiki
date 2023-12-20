@@ -11,3 +11,19 @@ The following files can be edited:
 **People.ini** - The baseline attributes for the in-game characters. Note most of these are overridden on a per-level basis.
 
 **Weapons.ini** - The attributes of all weapons available in-game, including their time and cost to research, etc
+
+## Cities.ini
+
+A list of all cities defined in the game for use on the world map screen. Note many cities are listed that are not used for any missions.
+
+**Variables:**
+
+**Name** - The name of the city as displayed on the world map
+
+**Coord** - X and Y coordinates to place the city on the world map
+
+**MapsNo** - The unique number for this map so the game knows to show the marker there when a mission takes place on this map
+
+**Flag** - Unknown
+
+
