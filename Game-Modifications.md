@@ -16,7 +16,7 @@ The following files can be edited:
 
 A list of all cities defined in the game for use on the world map screen. Note many cities are listed that are not used for any missions.
 
-**Variables:**
+<u>Variables:</u>
 
 **Name** - The name of the city as displayed on the world map
 
