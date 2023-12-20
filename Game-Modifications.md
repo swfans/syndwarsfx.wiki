@@ -133,15 +133,19 @@ An actual mission index entry is defined as follows. Note a minimum of Name, Sou
 <u>Netscan Entries</u>
 
 These determine the entries available in the "Netscan" ("inquisitor" for the zealots) information box in mission briefings. Each entry must begin from the first entry N00.
+
 Valid types are:
 
 NETSCAN_OBJ_TARGET( Coord(7296,0,4352) ) = Add a point on the briefing map at this coordinate. Multiple points can be added by separating with commas, e.g. NETSCAN_OBJ_TARGET( Coord(14976,0,1664), Coord(30464,0,21504) 
+
 NETSCAN_OBJ_INFORM( Cost(500), Reward(200000) ) = A hidden piece of information the player can unlock for the price listed in Cost
+
 NETSCAN_OBJ_VIDEO( Coord(8960,0,21248), Anim(1) ) = Playback an .fli video from the path data\EQUIP\NETxx.fli. The Anim number is the number in the filename to play (less than ten does not need to be padded with a 0)
 
 e.g.
 
 N00 = NETSCAN_OBJ_TARGET( Coord(6528,0,20480) )
+
 N01 = NETSCAN_OBJ_VIDEO( Coord(8960,0,21248), Anim(1) )
 
 
