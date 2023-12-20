@@ -45,7 +45,7 @@ miss099.ini = multiplayer levels list
 
 These are defined at the top of the file.
 
-**TextName **= The name of the campaign 
+**TextName** = The name of the campaign 
 
 **TextId** = The text ID in text.dat containing this campaign name
 
