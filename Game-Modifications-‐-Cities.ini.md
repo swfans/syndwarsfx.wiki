@@ -8,4 +8,4 @@ A list of all cities defined in the game for use on the world map screen. Note m
 
 **MapsNo** - The unique number for this map so the game knows to show the marker there when a mission takes place on this map
 
-**Flag** - Unknown
+**Flag** - Not used
