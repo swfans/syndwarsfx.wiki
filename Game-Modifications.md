@@ -31,9 +31,13 @@ A list of all cities defined in the game for use on the world map screen. Note m
 The missxxx.ini files are how the fan port stores Syndicate Wars campaigns and mission objectives of every level in the game. In the original DOS release of the game, there were multiple files called ALLXXX.MIS that contained this data. However the game only supported using one of them, and they were in a complex proprietry structure that was difficult to edit (as the intention was players should never touch it). With the fan port this data is now presented as a text based .ini file that can be edited in any text editor, and without complex knowledge of the data structure. By editing these files it's now possible to change the properties of the campaign and the objectives the player must achieve to complete the missions that make up the campaign.
 
 miss000.ini = original Eurocorp campaign
+
 miss001.ini = original Church of the New Epoch campaign
+
 miss002.ini = Recreation of the unfinished cut Unguided campaign 
+
 miss003.ini = a bonus campaign of the large number of leftover [cut levels](https://tcrf.net/Syndicate_Wars_(DOS)#Unused_Levels) included with the game arranged to make them playable
+
 miss099.ini = multiplayer levels list
 
 
