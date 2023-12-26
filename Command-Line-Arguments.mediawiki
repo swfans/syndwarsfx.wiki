@@ -18,7 +18,7 @@ These are arguments that are new to the port, or have changed syntax since the D
 |-
 | '''-W''' or '''--windowed''' || Starts the game in Windowed mode
 |-
-| '''-u''' || Set player username. This will load existing saved preferences under that name to import settings like key bindings, deep radar and audio settings on game start (using '''-m''' argument). E.g. '''-u JOHN'''
+| '''-u''' (username) || Set player username. This will load existing saved preferences under that name to import settings like key bindings, deep radar and audio settings on game start (using '''-m''' argument). E.g. '''-u JOHN'''
 |}
 
 ===Original Game Arguments===
