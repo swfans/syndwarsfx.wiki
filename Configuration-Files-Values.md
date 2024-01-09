@@ -5,7 +5,7 @@ Usage: ResGameHi="[screen width]x[screen height]x[screen colour depth]"
 
 e.g. ResGameHi="1024x768x8"
 
-Syndicate Wars supports two different screen resolutions, a "high resolution" one that uses the high res art assets for HUD etc, and a low resolution one that uses low res art assets for the HUD. This setting allows changing the high res screen mode to the desired mode. Note that screen resolutions need to be in 4:3 aspects ratio. The game only works in 8 bit colour depth (i.e. 256 colours on screen), but higher bit depths can be set. This is for compatibility with some older graphics cards that cannot draw the screen properly in 8 bit mode, so try this if you experience issues with corrupt graphics.
+Syndicate Wars supports two different screen resolutions, a "high resolution" one that uses the high res art assets for HUD etc, and a low resolution one that uses low res art assets for the HUD. This setting allows changing the high res screen mode to the desired mode. Note that screen resolutions can now be in 16:9 or 4:3 aspect ratios. The game only works in 8 bit colour depth (i.e. 256 colours on screen), but higher bit depths can be set. This is for compatibility with some older graphics cards that cannot draw the screen properly in 8 bit mode, so try this if you experience issues with corrupt graphics.
 
 Note that higher resolutions than 640 x 480 are somewhat experimental at this point in development, so may result in graphical glitches and misaligned HUD elements. Use with caution.
 
