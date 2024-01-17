@@ -35,6 +35,11 @@ This is a limitation of the original game. While it allows the player to rebind 
 ### In-game I have no music
 This is a common issue caused by installing the game from an iso image mounted in a virtual drive. While this is supported, you must choose not to install the music as the ripper tool will fail, and instead you should rip the audio tracks manually yourself to a directory called Music in the root of the install directories. The ripped tracks need to be in Ogg Vorbis format, with the file names **track_1.ogg**, **track_2.ogg**, and **track_3.ogg**.
 
+### Why is my research slower than in the original DOS game?
+The research in the original game is subject to an integer overflow bug that causes many of the more expensive items to research much faster compared to the numbers shown on the screen. This has been fixed in the port, resulting in the more expensive items requiring much more funding to reach comparable research times.
+
+With research being configurable through .ini files, it is possible to emulate the behaviour of the original DOS game. The required numbers can be found [here](https://github.com/swfans/swars/issues/47#issuecomment-1630050304).
+
 ### I don't like waiting for the menus to draw, can I skip this?
 Yes, press the space bar to skip drawing. If you don't want to wait for them at all, go to the Visual Depth menu and set the Projector Speed to Fast
 
