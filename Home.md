@@ -37,9 +37,9 @@ If you are installing the game from a CD iso image running from a virtual drive 
 
 ## Starting the Game
 
-As with the original DOS release, the port supports several command line arguments. These are mainly for debugging purposes, but also enable the ability to replay favourite missions, and even levels that were cut from the game. See the [Command line arguments page](https://github.com/swfans/swars/wiki/Command-Line-Arguments) for full information.
+As with the original DOS release, the port supports several command line arguments. These are mainly for debugging purposes, but also enable the ability to replay favourite missions, and even levels that were cut from the game. See the [Command line arguments](https://github.com/swfans/swars/wiki/Command-Line-Arguments) page for full information.
 
-Note the port supports new configuration options that must be set in config.ini. This includes the ability to set HD screenmodes. See the [configuration file values](https://github.com/swfans/swars/wiki/Configuration-Files-Values) pagae for valid options.
+Note the port supports new configuration options that must be set in config.ini. This includes the ability to set HD screenmodes. See the [configuration file values](https://github.com/swfans/swars/wiki/Configuration-Files-Values) page for valid options.
 
 It's also recommended to setup a [user login profile](https://github.com/swfans/swars/wiki/User-Login-Profiles) in-game to preserve your preferences and key bindings between campaigns.
 
