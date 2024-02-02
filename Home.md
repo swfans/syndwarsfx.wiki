@@ -11,7 +11,7 @@ This project is entirely fan-led and non-profit, and has no connection to Electr
 An overview of some of the features and improvements compared to the original releases of the game:
 * Runs on Windows, Linux, and MacOS
 * Windowed support
-* Support for higher resolution graphic rendering
+* Support for [higher resolution](https://github.com/swfans/swars/wiki/Configuration-Files-Values) graphic rendering, including HD screen modes
 * Integrated support for pre-alpha level formats, allowing another 72 levels that came with the game to be played
 * Unique levels from the PlayStation version ported and available to play
 * Preliminary restoration and expansion of the cut Unguided campaign
