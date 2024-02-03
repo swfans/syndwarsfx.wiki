@@ -17,7 +17,7 @@ An overview of some of the features and improvements compared to the original re
 * Preliminary restoration and expansion of the cut Unguided campaign
 * Support for [modifying](https://github.com/swfans/swars/wiki/Game-Modifications) the game: 
    * Tweak item purchase and research costs and times
-   * Customise what sounds you'd like to hear from which version of the game
+   * Customise what [sounds](https://github.com/swfans/swars/wiki/Game-Modifications-%E2%80%90-SOUND.DAT) you'd like to hear from which version of the game
    * Modify existing and create custom [campaigns](https://github.com/swfans/swars/wiki/Game-Modifications-%E2%80%90-Missxx.ini) with the mission order and rewards you want
 * Many original game bugs fixed, including explosives inventory issues, the ability to hear the second MIDI tension tune, and several game text and mission briefing errors
 
