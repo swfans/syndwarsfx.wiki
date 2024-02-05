@@ -20,8 +20,11 @@ Note the first line of the file is merely a descriptor, use this to leave a note
 
 ## Custom Sounds - Running SndBanker
 
-Once you've added or removed the sounds from the text file list as per preference, it's now time to build a new SOUND.DAT. In a command prompt or terminal, depending on operating system, navigate to the directory SndBanker was saved in. Then run **sndbanker.exe -o SOUND.DAT filelist_mine.txt**
-Where "filelist_mine.txt" should be replaced with the filename of the .txt file you created in the step above. If the file was created correctly, you should now have a new SOUND.DAT file created in the directory. Copy this file and overwrite the existing one in the game's sound/ folder. If you want to go back to the game's original sounds, then just overwrite it with the SOUND.DAT from the original game CD.
+Once you've added or removed the sounds from the text file list as per preference, it's now time to build a new SOUND.DAT. In a command prompt or terminal, depending on operating system, navigate to the directory SndBanker was saved in. Then run 
+
+**sndbanker.exe -o SOUND.DAT .\filelist_mine.txt**
+
+Where "filelist_mine.txt" should be replaced with the filename of the .txt file you created in the step above. Note this needs to include the path to the file, you will still need to precede it with ".\" if it is in the current directory. If the file was created correctly, you should now have a new SOUND.DAT file created in the directory. Copy this file and overwrite the existing one in the game's sound/ folder. If you want to go back to the game's original sounds, then just overwrite it with the SOUND.DAT from the original game CD.
 
 ## Game version sound differences
 
