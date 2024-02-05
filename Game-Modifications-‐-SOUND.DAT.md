@@ -1,8 +1,8 @@
-Syndicate Wars uses a very similar file format to other mid '90s Bullfrog games to store its sound effects. These are found in the file SOUND.DAT, and it consists of all the game's constituent .wav sound effect files joined together, along with several tables of data logging the sound files' original filenames, and positions in the files. SOUND.DAT files actually changed massively between the game's releases, with innocous regional releases often having very different sound effects across the board.
+Syndicate Wars uses a very similar file format to other mid '90s Bullfrog games to store its sound effects. These are found in the file SOUND.DAT, and it consists of all the game's constituent .wav sound effect files joined together, along with several tables of data logging the sound files' original filenames, and positions in the files. SOUND.DAT files actually changed massively between the game's releases, with innocuous regional releases often having very different sound effects across the board.
 
 The fan port now has tooling to allow customisation of these files, so users can create a SOUND.DAT that mixes and matches sounds from specific versions to their taste.
 
-The other crucial part of how SOUND.DAT works is the long table of entries inside to mark which file is where in the index order of the file. Each "slot" in this index has a specific role in the game, and is not arbitrary. As an example, the fifth entry in the SOUND.DAT is the sound effect played when a plasma lance weapon is fired. Therefore any sound effect could be put into this or other slots and it will be heard in-game for whatever the intended event was for that sound slot.
+The other crucial part of how SOUND.DAT works is the long table of entries inside to mark which file is where in the index order of the file. Each "slot" in this index has a specific role in the game, and is not arbitrary. As an example, the fifth entry in the SOUND.DAT is the sound effect played when a plasma lance weapon is fired. Therefore, any sound effect could be put into this or other slots and it will be heard in-game for whatever the intended event was for that sound slot.
 
 ## Custom Sounds - Preparation
 
@@ -20,7 +20,7 @@ Note the first line of the file is merely a descriptor, use this to leave a note
 
 ## Custom Sounds - Running SndBanker
 
-Once you've added or removed the sounds from the text file list as per preference, it's now time to build a new SOUND.DAT. In a command prompt or terminal, depending on operatin system, navigate to the directory SndBanker was saved in. Then run **sndbanker.exe -o SOUND.DAT filelist_mine.txt**
+Once you've added or removed the sounds from the text file list as per preference, it's now time to build a new SOUND.DAT. In a command prompt or terminal, depending on operating system, navigate to the directory SndBanker was saved in. Then run **sndbanker.exe -o SOUND.DAT filelist_mine.txt**
 Where "filelist_mine.txt" should be replaced with the filename of the .txt file you created in the step above. If the file was created correctly, you should now have a new SOUND.DAT file created in the directory. Copy this file and overwrite the existing one in the game's sound/ folder. If you want to go back to the game's original sounds, then just overwrite it with the SOUND.DAT from the original game CD.
 
 ## Game version sound differences
