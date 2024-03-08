@@ -28,12 +28,11 @@ An overview of some of the features and improvements compared to the original re
 The fan port does not include Syndicate Wars' data files. To install the game you will need an original copy of the game for its data. At this point it's believed all released versions of the game on PC are supported, including the following:
 
 * [GoG Download version](https://www.gog.com/en/game/syndicate_wars)
-* Original European/USA DOS release CD
+* Original European/USA/Taiwanese DOS release CD
 * German DOS release CD
 * Japanese Windows release CD - only English and French languages from this release are supported, Japanese text is not yet supported.
 * Korean DOS release CD - Choose English language only if using
 
-The Taiwanese version has not yet been tested, but is believed to also work.
 The GoG and European/USA releases are the recommended versions to install from. The Japanese and Korean versions are not recommended due to the removal of some content from both versions, and many balance changes to the latter.
 For German language you will need either the GoG version of the game, or the specific German CD. The standard European release of the game does not include German language files.
 
