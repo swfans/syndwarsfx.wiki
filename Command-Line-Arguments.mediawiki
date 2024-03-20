@@ -6,7 +6,7 @@ These are arguments that are new to the port, or have changed syntax since the D
 {| class="wikitable"
 ! Argument !! Notes
 |-
-|'''-d (desired debug mode)'''|| Activate in-game level debug modes. Current additional arguments are: t - for Thing debug mode, and o for Objective debug mode. Usage: '''-d t''' or '''-d o''' or '''-d to'''
+|'''-d (desired debug mode)'''|| Activate in-game level debug modes. Current additional arguments are: t - for Thing debug mode, o for Objective debug mode, and c for Collision debug mode. These can be combined to enable all or selective modes at the same time. Usage examples: '''-d t''' or '''-d o''' or '''-d c''' or '''-d toc'''
 |-
 | '''-h''' or '''--help''' || Show the command line help
 |-
