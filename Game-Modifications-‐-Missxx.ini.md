@@ -76,7 +76,7 @@ An actual mission index entry is defined as follows. Note a minimum of Name, Sou
 
 **FailID** - Index of the "mailN.txt" message to be opened on mission fail - not used
 
-**SpecialTrigger** - Activates third mission listed if first two have been beaten
+**SpecialTrigger** - Activates a special set of up to three missions that will share the briefing of the first listed mission. These use the pink mission tab in the menus.
 
 **SuccessTrigger** - Up to 3 mission numbers separated by spaces that are unlocked by completing this mission
 
