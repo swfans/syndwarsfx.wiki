@@ -1,4 +1,4 @@
-This file allows the modification of some elements of the game engine and in-game mechanics.
+This file allows the modification of some elements of the game engine and in-game mechanics. It can be found in the conf directory in the game's root.
 
 ## Engine Variables
 
