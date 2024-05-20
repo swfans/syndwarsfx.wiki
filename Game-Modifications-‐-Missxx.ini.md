@@ -100,6 +100,8 @@ An actual mission index entry is defined as follows. Note a minimum of Name, Sou
 
 **PreProcess** - After starting the level, quickly simulate that many game turns before starting at normal simulation speed
 
+**Atmosphere** - Sets the mission weather and any special atmospheric settings. Two variables must be set. The first is the level location, used for special effects. This variable can be EARTH, SPACE, or MOON. EARTH and MOON determine which background ambience loops will play, whereas SPACE will also make the background a starfield (as seen in the Orbital Station level). The second variable is the weather. This can be SUNNY (no weather effect), RAINY, or SNOW. An example would be EARTH RAINY to set a level with the standard earthbound city ambience and rain.
+
 <u>Netscan Entries</u>
 
 These determine the entries available in the "Netscan" ("inquisitor" for the zealots) information box in mission briefings. Each entry must begin from the first entry N00.
