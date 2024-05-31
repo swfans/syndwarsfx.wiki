@@ -12,6 +12,12 @@ Default value is 127.
 
 Default value is 260.
 
+## Interface Variables
+
+**ShowTargetHealth** - In fact the original game was supposed to show the health and shield value of enemies when moused-over via a pair of small bars at the right side of the targeting recticle. This is broken in the original release of the game, but can be enabled here (as some might consider the option cheating). 
+
+Default value is False
+
 ## Research Variables
 
 Gameplay elements around scientific research can be controlled with the following variables:
