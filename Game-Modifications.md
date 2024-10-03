@@ -8,6 +8,8 @@ The following files can be edited:
 
 **Missxxx.ini** - Definitions for Syndicate Wars campaigns. Miss000.ini and Miss001 are the definitions of the Eurocorp and Church of the New Epoch campaigns. These files allow the path through each campaign to be altered, including which missions are unlocked when and how, and which rewards the player gets for doing so.
 
+**Rules.ini** - A file to configure game rules that are now exposed by the fan port, allowing customisation of how the game plays beyond what was possible in the original release of the game.
+
 **People.ini** - The baseline attributes for the in-game characters. Note most of these are overridden on a per-level basis.
 
 **Weapons.ini** - The attributes of all weapons available in-game, including their time and cost to research, etc
