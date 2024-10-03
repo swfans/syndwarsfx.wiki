@@ -12,7 +12,7 @@ Default value is 127.
 
 Default value is 260.
 
-## Interface Variables
+## Scanner Variables
 
 **BaseZoomFactor** - This variable determines how much map area is visible on the in-game scanner map. Valid values range from 16 to 512, where 512 would make the whole map visible. In the original game, this value was around 180 for high res mode.
 
@@ -21,6 +21,8 @@ Default value is 180.
 **UserZoomFactor** - Factor of how the user-controlled zoom level (weapon zoom) increases area visible on scanner map. In the original game, this value was around 64 for low res mode and around 256 for high res.
 
 Default value is 192.
+
+## Interface Variables
 
 **ShowTargetHealth** - In fact the original game was supposed to show the health and shield value of enemies when moused-over via a pair of small bars at the right side of the targeting recticle. This is broken in the original release of the game, but is fixed in the port and can be enabled here (as some might consider the option cheating). 
 
@@ -46,3 +48,8 @@ Default value is 125.
 
 Default value is 0.
 
+## Revenue Variables
+
+**PersuadedPersonWeaponsSellCostPermil** - In the original release of the game, peeps persuaded at the end of a mission give a small cash bonus each. However, any weapons they carry count for nothing and are simply lost. This variable can by used to grant a monetary bonus based on the set percentage of the value of each weapon carried by a persuaded person at the end of a level. By default the feature is disabled to match the behaviour of the original game.
+
+Default value is 0.
