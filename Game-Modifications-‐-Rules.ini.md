@@ -14,6 +14,14 @@ Default value is 260.
 
 ## Interface Variables
 
+**BaseZoomFactor** - This variable determines how much map area is visible on the in-game scanner map. Valid values range from 16 to 512, where 512 would make the whole map visible. In the original game, this value was around 180 for high res mode.
+
+Default value is 180.
+
+**UserZoomFactor** - Factor of how the user-controlled zoom level (weapon zoom) increases area visible on scanner map. In the original game, this value was around 64 for low res mode and around 256 for high res.
+
+Default value is 192.
+
 **ShowTargetHealth** - In fact the original game was supposed to show the health and shield value of enemies when moused-over via a pair of small bars at the right side of the targeting recticle. This is broken in the original release of the game, but is fixed in the port and can be enabled here (as some might consider the option cheating). 
 
 Default value is False
