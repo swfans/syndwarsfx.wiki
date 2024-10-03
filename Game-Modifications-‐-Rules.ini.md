@@ -42,14 +42,14 @@ Default value is 4.
 
 **WeaponDonateResearchIncrPermil** - This setting controls a bugged feature of the original game that now works in the fan port. It's possible to donate weapons that have been found in the field but not yet researched to your scientists to give a small boost to the research time of that item. To do this, set the desired weapon as the current research project, then drag the weapon from the Equip screen inventory onto the R&D tab icon at the bottom of the screen. This will donate the weapon, permanently losing it, but gaining a boost to research of that item type. The value set here determines how much of a boost to research is granted, by default 0.125 or 1/8th more research per day. Note that currently this boost is not written to saves, so will not persist between sessions if a game is saved/loaded.
 
-Default value is 125.
+Value ranges from 0 (no increase from donations) through 1000 (double research generated per day) to 9000 (research 10x faster). Default value is 125.
 
-**DailyProgressRtcMinutes** - This setting restores and controls another cut feature. There is functionality within the code to allow the game's clock to work vs the computer's real time clock. This means that the research timer in the game will advance while within the menu system, instead of only while the player is in a mission, like the final game. The setting determines how many real world minutes need to pass to advance the in-game calendar for one day. So, e.g. a value of 60 would mean a real world hour would need to pass for the game clock to increase by one day. A value of 0 disables this feature and prevents time from passing in the menus like the original version of the game.
+**DailyProgressRtcMinutes** - This setting restores and controls another cut feature. There is functionality within the code to allow the game's clock to work vs the computer's real time clock. This means that the research timer in the game will advance while within the menu system, instead of only while the player is in a mission, like the final game. The setting determines how many real world minutes need to pass to advance the in-game calendar for one day. So, e.g. a value of 60 would mean a real world hour would need to pass for the game clock to increase by one day.
 
-Default value is 0.
+Value ranges from 0 (time progress within menus is disabled) through 1 (day passes each minute) to 1440 (day passes each time real day passes). Default value is 0.
 
 ## Revenue Variables
 
-**PersuadedPersonWeaponsSellCostPermil** - In the original release of the game, peeps persuaded at the end of a mission give a small cash bonus each. However, any weapons they carry count for nothing and are simply lost. This variable can by used to grant a monetary bonus based on the set percentage of the value of each weapon carried by a persuaded person at the end of a level. By default the feature is disabled to match the behaviour of the original game.
+**PersuadedPersonWeaponsSellCostPermil** - In the original release of the game, peeps persuaded at the end of a mission give a small cash bonus each. However, any weapons they carry count for nothing and are simply lost. This variable can by used to grant a monetary bonus based on the set fraction of the value of each weapon carried by a persuaded person at the end of a level. By default the feature is disabled to match the behaviour of the original game.
 
-Default value is 0.
+Value ranges from 0 (no refund for weapons) to 1000 (refund of full weapon purchase cost). Default value is 0.
