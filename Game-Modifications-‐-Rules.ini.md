@@ -32,7 +32,7 @@ Default value is False
 
 Gameplay elements around scientific research can be controlled with the following variables:
 
-**DailyScientistDeathChancePermil** - If the player overworks their scientists by increasing research funding beyond the optimal cost/benefit ratio (specifically for each million credits of funding put in), there is a chance per day of researching they will have lab accidents and die, permanently disadvantaging the player. This variable controls the likelihood of this happening. The most common use case for this variable is to disable scientist deaths by setting to 0. 
+**DailyScientistDeathChancePermil** - Each day research is running, there is a chance scientists will have lab accidents and die, permanently disadvantaging the player. This variable controls the likelihood of this happening. The most common use case for this variable is to disable scientist deaths by setting it to 0. 
 
 Default value is 20.
 
