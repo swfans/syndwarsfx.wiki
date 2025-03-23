@@ -48,6 +48,9 @@ Yes, press the space bar to skip drawing. If you don't want to wait for them at 
 ### I can't see inside buildings/buildings are blocking my view
 There are two ways to assist with this. Firstly try setting Deep Radar to On in the Visual Depth menu. This will make buildings that would occlude the view of the player characters transparent. You can also toggle this on and off in game by pressing CTRL+F6. To actually see inside buildings, hold down the B key on the keyboard. This makes buildings invisible when held, allowing to clearly see enemies inside of a building. Try using the appropriate mist slider setting if you want to get the drop on enemies in hard to see places.
 
+### Where saved games stored?
+Under Linux or in a Windows portable install, they are stored in the game's qdata\savegame directory. In a Windows non-portable install, they are stored in the %AppData%\Roaming\Syndicate Wars\qdata\savegame location.
+
 ### What is a "Mortal Game"?
 This is essentially a so-called ['ironman'](https://en.wikipedia.org/wiki/Permadeath#In_single-player_video_games) mode that was present in the original game, but was buggy and poorly explained. In this mode the player cannot manually save the game, instead an auto save is updated once a mission has been beaten (or failed). Failure is not tolerated in Mortal Game mode, and failing a mission results in the Mortal Game save being deleted and thus the entire campaign being lost! 
 
