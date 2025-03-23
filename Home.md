@@ -39,6 +39,10 @@ For German language you will need either the GoG version of the game, or the spe
 If you are installing the game for the first time on Windows, please download the Setup file from the releases page. This will guide you through the process and make sure everything is setup for the game to work correctly. If you are upgrading an existing installation the patch download is recommended, just extract the contents of mingw32\opt\swars in the zip file over your existing game installation.
 If you are installing the game from a CD iso image running from a virtual drive in Windows, please do NOT choose to install the music. The current audio ripping tool will fail on virtual drives. Instead please rip the audio tracks manually yourself to a directory called Music in the root of the install directories. The ripped tracks need to be in Ogg Vorbis format, with the file names track_1.ogg, track_2.ogg, and track_3.ogg.
 
+### Portable Install
+
+Linux installations are portable by default. However, Windows installs of the game default to storing their user data (saved games, etc) to the appdata folder. If you would prefer a portable installation, choose this option in the installer, and instead saves will be stored in the game's own qdata\savegame directory. Note that this setup is not compatible with running the game from Program Files in Windows which needs a non-portable install. Portable Mode is initiated if the registry key Computer\HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Syndicate Wars\CurrentVersion\InstallPath is not present.
+
 ## Starting the Game
 
 As with the original DOS release, the port supports several command line arguments. These are mainly for debugging purposes, but also enable the ability to replay favourite missions, and even levels that were cut from the game. See the [Command line arguments](https://github.com/swfans/swars/wiki/Command-Line-Arguments) page for full information.
