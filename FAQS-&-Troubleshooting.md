@@ -10,6 +10,10 @@ Multiplayer mode is not yet implemented.
 
 Joystick controls are not yet implemented.
 
+### When I start the game I get a black screen in the menus, with the game running behind it
+
+This is usually due to missing files from the [SWars GFX](https://github.com/swfans/swars-gfx) repository. If you are installing manually, make sure to download and extract the latest release files from there. If you are using the official installer, please log an issue if this happens.
+
 ### When I run the game I get a dark/corrupt screen
 
 This is a known issue on older graphics cards that do not correctly support 8 bit screen modes. To work around this, try setting the game to use 24 bit screen modes instead. To do this, add the following to the **config.ini** file in the game's root directory using a text editor. Make sure to remove any duplicates of these lines you may have already added:
