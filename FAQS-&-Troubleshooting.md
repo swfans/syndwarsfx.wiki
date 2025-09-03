@@ -52,7 +52,7 @@ Yes, press the space bar to skip drawing. If you don't want to wait for them at 
 ### I can't see inside buildings/buildings are blocking my view
 There are two ways to assist with this. Firstly try setting Deep Radar to On in the Visual Depth menu. This will make buildings that would occlude the view of the player characters transparent. You can also toggle this on and off in game by pressing CTRL+F6. To actually see inside buildings, hold down the B key on the keyboard. This makes buildings invisible when held, allowing to clearly see enemies inside of a building. Try using the appropriate mist slider setting if you want to get the drop on enemies in hard to see places.
 
-### Where saved games stored?
+### Where are saved games stored?
 Under Linux or in a Windows portable install, they are stored in the game's qdata\savegame directory. In a Windows non-portable install, they are stored in the %AppData%\Roaming\Syndicate Wars\qdata\savegame location.
 
 ### What is a "Mortal Game"?
