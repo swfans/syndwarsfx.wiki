@@ -1,6 +1,6 @@
 # Introduction
 
-This is a fan-made open source port of the Bullfrog Productions game Syndicate Wars for modern operating systems. The objective of the project is to make the game playable on modern operating systems as well as fix legacy game bugs, and introduce some new features and improvements to the original game.
+Syndwarsfx is a fan-made open source port of the Bullfrog Productions game Syndicate Wars for modern operating systems. The objective of the project is to make the game playable on modern operating systems as well as fix legacy game bugs, and introduce some new features and improvements to the original game.
 
 This project is a continuation of the original [Syndicate Wars port](http://swars.vexillium.org/) created by Unavowed and Gynvael Coldwind. However, they are not involved with development of this project, so please do not contact them for support.
 
@@ -25,7 +25,7 @@ An overview of some of the features and improvements compared to the original re
 
 ## Installing the game
 
-The fan port does not include Syndicate Wars' data files. To install the game you will need an original copy of the game for its data. At this point it's believed all released versions of the game on PC are supported, including the following:
+Syndwarsfx does not include Syndicate Wars' data files. To install the game you will need an original copy of the game for its data. At this point it's believed all released versions of the game on PC are supported, including the following:
 
 * [GoG Download version](https://www.gog.com/en/game/syndicate_wars)
 * Original European/USA/Taiwanese DOS release CD
@@ -38,7 +38,7 @@ For German language you will need either the GoG version of the game, or the spe
 
 If you are installing the game for the first time on Windows, please download the Setup file from the releases page. This will guide you through the process and make sure everything is setup for the game to work correctly. If you are upgrading an existing installation the recommended process is to use the update option of the installer, as it will download the required external resources for you automatically.
 
-Patches and the port itself can also be downloaded and installed by hand, just extract the contents of swars in the zip file over your existing game installation. Note however at this point the port also requires additional files to run correctly, and if patching manually, the requisite packages from the [Swars Levels](https://github.com/swfans/swars-levels), [Swars SFX](https://github.com/swfans/swars-sfx) **and** [Swars GFX](https://github.com/swfans/swars-gfx) repositories must be downloaded and extracted over the main install for the game to work correctly. The port will not start unless these additional steps are complete.
+Patches and the port itself can also be downloaded and installed by hand, just extract the contents of Syndwarsfx in the zip file over your existing game installation. Note however at this point the port also requires additional files to run correctly, and if patching manually, the requisite packages from the [Syndwarsfx Levels](https://github.com/swfans/swars-levels), [Syndwarsfx SFX](https://github.com/swfans/swars-sfx) **and** [Syndwarsfx GFX](https://github.com/swfans/swars-gfx) repositories must be downloaded and extracted over the main install for the game to work correctly. The port will not start unless these additional steps are complete.
 
 If you are installing the game from an iso image running from a virtual drive in Windows, please do NOT choose to install the music. The current audio ripping tool will fail on virtual drives. Instead please rip the audio tracks manually yourself to a directory called Music in the root of the install directories. The ripped tracks need to be in Ogg Vorbis format, with the file names track_1.ogg, track_2.ogg, and track_3.ogg.
 
