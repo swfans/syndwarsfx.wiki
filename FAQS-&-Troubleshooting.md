@@ -38,7 +38,7 @@ This is a limitation of the original game. While it allows the player to rebind 
 
 ### Where are execution logs usable for finding issues
 
-The game stores any error messages (and info messages for debug builds) in `error.log`. While most files accessed or created by the may use OS-specific directories with user files storage, the `error.log` is created very early during the startup and therefore never uses these directories. The game always tries to create it at start of execution, in the CWD (meaning the directory from which the game process was started).
+The game stores any error messages (and info messages for debug builds) in `error.log`. While most files accessed or created by the game may use OS-specific directories with user files storage, the `error.log` is created very early during the startup and therefore never uses these directories. The game always tries to create it at start of execution, in the CWD (meaning the directory from which the game process was started).
 
 If the log cannot be created during startup, an information is logged to stdout, or in other words - the console window attached to the game.
 
@@ -69,7 +69,10 @@ Yes, press the space bar to skip drawing. If you don't want to wait for them at 
 There are two ways to assist with this. Firstly try setting Deep Radar to On in the Visual Depth menu. This will make buildings that would occlude the view of the player characters transparent. You can also toggle this on and off in game by pressing CTRL+F6. To actually see inside buildings, hold down the B key on the keyboard. This makes buildings invisible when held, allowing to clearly see enemies inside of a building. Try using the appropriate mist slider setting if you want to get the drop on enemies in hard to see places.
 
 ### Where are saved games stored?
-Under Linux or in a Windows portable install, they are stored in the game's `qdata\savegame` directory. In a Windows non-portable install, they are stored in the `%AppData%\Roaming\SyndWarsFX\qdata\savegame` location.
+
+Under Windows portable install, they are stored in the game's `qdata\savegame` directory. In a Windows non-portable install, they are stored in the `%AppData%\Roaming\SyndWarsFX\qdata\savegame` location.
+
+Under UNIX based OSes, the game gets the base folder from environment variables, and finally falls back to game's `qdata/savegame` directory only if no better home is found. First it checks `$XDG_CONFIG_HOME/syndwarsfx/qdata/savegame`, if the base variable is set. If not, `$HOME/Library/Preferences/SyndWarsFX/qdata/savegame` is a first fallback. For Apple OSes, `$HOME/.config/syndwarsfx/qdata/savegame` is the usual location.
 
 ### I've updated from an old version in non-portable mode, and now my saved games are missing
 This is due to a change in where saved games are stored. In older versions saved games were stored in `%AppData%\Roaming\Syndicate Wars\qdata\savegame` but now are stored in `%AppData%\Roaming\SyndWarsFX\qdata\savegame`. Therefore simply copy the files from the old savegame directory to the new one.
