@@ -6,9 +6,9 @@ For a full walkthrough of the game, see [here](http://syndicate.lubiki.pl/swars/
 
 Multiplayer mode is not yet implemented.
 
-### I can't configure my joystick
+### I can't move my agents with the joystick
 
-Joystick controls are not yet implemented.
+You must first set joystick as the control device for the player in the Interface menu. Note that multiple joysticks can be used, each player must be assigned the requisite joystick as their control device.
 
 ### When I start the game I get a black screen in the menus, with the game running behind it
 
